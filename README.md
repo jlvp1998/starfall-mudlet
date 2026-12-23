@@ -1,6 +1,6 @@
-# Starfall Mudlet
+# Starfall MUD Mudlet
 
-Starfall Mudlet is the Mudlet client made ready for Starfall Frontier
+Starfall MUD Mudlet is the Mudlet client made ready for Starfall Frontier
 (adultlife.chrisduffley.com, port 4000). It is set up for screen readers
 from the first start, has Starfall Frontier ready in its games list, and
 installs the Starfall Frontier soundpack by itself.
@@ -11,7 +11,7 @@ the GNU General Public License, version 2 or later.
 
 ## Version
 
-The newest version is 1.0.0, built from Mudlet 5.1.0.
+The newest version is 1.0.1, built from Mudlet 5.1.0.
 
 ## Downloads
 
