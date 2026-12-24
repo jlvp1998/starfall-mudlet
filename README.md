@@ -11,7 +11,7 @@ the GNU General Public License, version 2 or later.
 
 ## Version
 
-The newest version is 1.0.2, built from Mudlet 5.1.0.
+The newest version is 1.0.3, built from Mudlet 5.1.0.
 
 ## Downloads
 
